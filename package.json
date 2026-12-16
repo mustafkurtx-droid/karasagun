@@ -1,0 +1,25 @@
+{
+  "name": "karasagun",
+  "version": "0.1.0",
+  "description": "Karasagun • Taş Geçit",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "portable": "node scripts/portable.mjs"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "@types/three": "^0.180.0",
+    "prettier": "^3.10.2",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.2"
+  }
+}

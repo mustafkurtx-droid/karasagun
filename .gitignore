@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.zip
+/kerem-psx.png
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db

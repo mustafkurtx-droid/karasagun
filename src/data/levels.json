@@ -1,0 +1,23 @@
+{
+  "carsi": {
+    "start": [-0.46, 0, 10.21],
+    "toros": [2.26, 0, 5.45],
+    "ptt": [-2.48, 0, 4.55],
+    "desk": [-1.84, 0, -5.45],
+    "enemy": [0.45, 0, -12.7],
+    "gate": [0, 0, -14],
+    "arch": -3,
+    "threshold": -7,
+    "shops": [
+      ["ŞAFAK BAKKALİYESİ", "BERBER NİHAT", "GÜVEN TERZİSİ"],
+      ["ECZANE", "KARASAGUN FOTOĞRAF", "ÇINAR KIRAATHANESİ"]
+    ]
+  },
+  "passage": {
+    "start": [-0.53, 0, 4.76],
+    "arches": [3.4, -1.2, -5.8],
+    "bays": [5.7, 1.1, -3.5, -8.1],
+    "inscription": "Taş buz gibi. Damganın içindeki kızıl boya hâlâ ıslak.",
+    "doorNote": "Kapı içeriden sürgülenmiş. Eşikte bir avuç kül var."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "address": {
+    "title": "Adres notu",
+    "meta": "Aylin’in el yazısı  /  22 Ekim 1997",
+    "body": "Karasagun Sağlık Ocağı\nTaş Han Sokak, No. 7\n\nKerem,\n\nÇarşıdaki sarı telefondan aradım seni. Ahizeyi yerine koyduğumda içeriden hâlâ ses geliyordu. Bir çocuk yoklama alıyordu.\n\nHanı bul. Bekçinin defterinde benim adımın karşısına hangi tarihi yazmışlar, bir bak."
+  },
+  "tape": {
+    "title": "Aylin’in kaseti",
+    "meta": "Kompakt kaset  /  A yüzü",
+    "lines": [
+      "Abi… Belediye hoparlörünü duyuyor musun?",
+      "Ses başlayınca arkamdaki sokak kayboldu.",
+      "Avlunun sonunda kızıl bir damga var.",
+      "Ona dokun. Okulun anahtarını oraya sakladım."
+    ]
+  },
+  "register": {
+    "title": "Nöbet defteri",
+    "meta": "Taş Han  /  14 Kasım 1974",
+    "body": "Gece nöbeti, saat 03.17\n\nYatılı okuldan getirilen çocuklar revire sevk edildi. Sayımda bir kişi fazla çıktı.\n\nMisafir hanesine kurşun kalemle sonradan tek bir isim eklenmiş.\n\nAYLİN — Oda 7\n\nO tarihte kardeşim henüz doğmamıştı."
+  }
+}
